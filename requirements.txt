@@ -1,0 +1,11 @@
+torch>=1.13
+mmengine>=0.10.0
+mmcv==2.1.0
+mmsegmentation==1.2.2
+scikit-image
+scipy
+numpy
+Pillow
+ftfy
+regex
+albumentations==1.4.18
